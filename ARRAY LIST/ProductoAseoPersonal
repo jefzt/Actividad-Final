@@ -1,0 +1,13 @@
+public class ProductoAseoPersonal extends Producto {
+
+    private String uso;
+
+    public ProductoAseoPersonal(int id, String nombre, double precio, int cantidadEnStock, String uso) {
+        super(id, nombre, precio, cantidadEnStock);
+        this.uso = uso;
+    }
+
+    public String getUso() {
+        return uso;
+    }
+}
